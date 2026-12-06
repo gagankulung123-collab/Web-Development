@@ -1,0 +1,47 @@
+:root {
+    --bg-color: #B4D7CD;
+    --txt-color: #4ADD82;
+    --fvcolor:#2391FF;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; ;
+}
+body {
+    background-color: var(--bg-color);
+ 
+}
+img{
+    width: 175px;
+    height: 175px;
+    position: absolute;
+    top: 2.7%;
+    right: 2.7%;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    color: var(--fvcolor);
+     text-align:left;
+     margin-bottom: 20px;
+}
+h1{
+    color: red;
+    margin-bottom: 5px;
+}
+h2{
+    color: rgb(245, 84, 4);
+     margin-bottom: 5px;
+}
+.place{
+    color: green;
+    margin-top: 20px;
+     margin-bottom: 5px;
+}
+ol li::first-letter{
+    text-transform: uppercase;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--fvcolor);
+}
