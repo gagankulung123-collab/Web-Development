@@ -1,0 +1,67 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .calendar {
+      width: 400px;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .month {
+      text-align: center;
+      background-color: #4caf50;
+      color: white;
+      padding: 15px 0;
+    }
+
+    .days {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      background-color: #f4f4f4;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .day {
+      text-align: center;
+      padding: 5px 0;
+      color: #555;
+    }
+
+    .dates {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 1px;
+      background-color: #ddd;
+    }
+
+    .date, .empty {
+      text-align: center;
+      padding: 15px 0;
+      background-color: #fff;
+      color: #333;
+    }
+
+    .date:hover {
+      background-color: #e0f7fa;
+      cursor: pointer;
+    }
+
+    .empty {
+      background-color: transparent;
+    }
+
+    #fiv, #twe, #nin, #tw{
+      color: red;
+    }
+
