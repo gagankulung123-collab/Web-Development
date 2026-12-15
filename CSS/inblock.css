@@ -1,0 +1,9 @@
+p span{
+    color:blue;
+}
+.wrapper ul{
+    display: flex;
+    gap:20px;
+    list-style: none;
+    align-content:center;
+}
