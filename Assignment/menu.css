@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(17, 15, 15);
+
+ }
+ 
+ .gr{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; 
+    margin-right: 10px;  
+    padding: 5px 5px;
+}
+
+ .name{
+    display: flex;
+    align-items: center;
+    margin-left: 22px;
+    text-decoration: none;
+    color: orange;
+}
+
+.hyperlink{
+    display: flex;
+    gap:20px;
+   list-style: none;
+   margin-right: 30px;
+}
+
+.hyperlink a{
+    text-decoration: none;
+    color: white;
+}
+
+.hyperlink a:hover{
+    color: orange;
+}
+
+p{
+    margin-top: 15px;
+}
