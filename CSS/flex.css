@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* .box{
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    margin: 10px 0;
+    font-size: 20px;
+    color: white;
+    flex-shrink:1;
+}
+
+.box-wrapper{
+    display: flex;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 15px;
+} */
+
+
+/* .flex{
+    display: flex;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.grow1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: green;
+    width: 90px;
+    height: 90px;
+    margin: 10px 0;
+    font-size: 20px;
+    color: white;
+flex-grow: 1;
+}
+.grow2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:blueviolet;
+    width: 90px;
+    height: 90px;
+    margin: 10px 0;
+    font-size: 20px;
+    color: white;
+flex-grow: 1;
+} */
+
+.box-container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.beta-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: green;
+    width: 90px;
+    height: 90px;
+    margin: 10px 0;
+    font-size: 20px;
+    color: white;
+}
+
+main{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer{
+    background-color: rgb(203, 198, 73);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
