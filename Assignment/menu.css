@@ -29,9 +29,9 @@
 
 .hyperlink{
     display: flex;
-    gap:20px;
+    gap:55px;
    list-style: none;
-   margin-right: 30px;
+   margin-right: 65px;
 }
 
 .hyperlink a{
